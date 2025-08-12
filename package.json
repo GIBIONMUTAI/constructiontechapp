@@ -1,0 +1,27 @@
+{
+  "name": "constructiontechapp",
+  "version": "1.0.0",
+  "main": "Server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.3",
+    "node-modules": "^1.0.1"
+  },
+  "description": "Instructions for setting up and running the project locally.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GIBIONMUTAI/constructiontechapp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GIBIONMUTAI/constructiontechapp/issues"
+  },
+  "homepage": "https://github.com/GIBIONMUTAI/constructiontechapp#readme"
+}
